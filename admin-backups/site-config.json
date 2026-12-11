@@ -1,0 +1,35 @@
+{
+  "project": "Masud FF TOP UP",
+  "updatedAt": "2026-12-11T13:01:22.713Z",
+  "source": "Firebase CMS admin update",
+  "settings": {
+    "banners": [
+      "u1796987296073",
+      "d0",
+      "u1796987150463"
+    ],
+    "quick": [
+      {
+        "url": "https://t.me/Masudfftopup",
+        "label": "Telegram"
+      },
+      {
+        "label": "Join Group",
+        "url": ""
+      },
+      {
+        "label": "YouTube",
+        "url": ""
+      }
+    ],
+    "products": {
+      "uid-checker": {
+        "pill": "Free & instant check"
+      }
+    },
+    "texts": {
+      "siteName": "MASUD FF TOP UP"
+    }
+  },
+  "imageAsset": "admin-backups/images/logo"
+}
