@@ -1,6 +1,6 @@
 {
   "project": "Masud FF TOP UP",
-  "updatedAt": "2026-12-11T13:01:22.713Z",
+  "updatedAt": "2026-12-11T14:00:00.398Z",
   "source": "Firebase CMS admin update",
   "settings": {
     "banners": [
@@ -8,6 +8,11 @@
       "d0",
       "u1796987150463"
     ],
+    "products": {
+      "uid-checker": {
+        "pill": "Free & instant check"
+      }
+    },
     "quick": [
       {
         "url": "https://t.me/Masudfftopup",
@@ -22,11 +27,6 @@
         "url": ""
       }
     ],
-    "products": {
-      "uid-checker": {
-        "pill": "Free & instant check"
-      }
-    },
     "texts": {
       "siteName": "MASUD FF TOP UP"
     }
